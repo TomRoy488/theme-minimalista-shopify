@@ -1,0 +1,8 @@
+﻿.ayur-MiniMal-checkoutChoice {
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.ayur-MiniMal-checkoutChoice:hover {
+  border-color: #bfc3c9;
+  background: #f7f7f7;
+}

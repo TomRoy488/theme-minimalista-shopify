@@ -1,0 +1,38 @@
+.ayur-MiniMal-categoryHero {
+  min-height: 280px;
+  max-height: 280px;
+  background-position: center 34%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ayur-MiniMal-categoryProductMedia {
+  position: relative;
+  min-height: 420px;
+  max-height: 420px;
+}
+
+.ayur-MiniMal-categoryProductImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0;
+  transition: transform 240ms ease;
+}
+
+.ayur-MiniMal-categoryProductCard:hover .ayur-MiniMal-categoryProductImage {
+  transform: scale(1.02);
+}
+
+.ayur-MiniMal-categoryFilters section:first-child {
+  padding-bottom: 18px;
+}
+
+@media (min-width: 768px) {
+  .ayur-MiniMal-categoryHero {
+    min-height: 380px;
+    max-height: 380px;
+  }
+}

@@ -1,0 +1,14 @@
+﻿.ayur-MiniMal-orderStatus.is-processing {
+  background: #ebe7d8;
+  color: #7a6330;
+}
+
+.ayur-MiniMal-orderStatus.is-shipped {
+  background: #dde8f4;
+  color: #345d83;
+}
+
+.ayur-MiniMal-orderStatus.is-delivered {
+  background: #deebde;
+  color: #3f6a3f;
+}

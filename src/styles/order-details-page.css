@@ -1,0 +1,18 @@
+﻿.ayur-MiniMal-orderDetailStepDot {
+  height: 13px;
+  width: 13px;
+  border-radius: 999px;
+  border: 2px solid #9ca1a8;
+  background: transparent;
+}
+
+.ayur-MiniMal-orderDetailStepDot.is-complete {
+  border-color: #252a30;
+  background: #252a30;
+}
+
+.ayur-MiniMal-orderDetailsSupport {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}

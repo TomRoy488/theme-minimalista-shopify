@@ -1,0 +1,236 @@
+.ayur-MiniMal-hero {
+  width: 100%;
+  max-height: 540px;
+}
+
+.ayur-MiniMal-slide,
+.ayur-MiniMal-mobileSlide,
+.ayur-MiniMal-categoryCard,
+.ayur-MiniMal-productMedia,
+.ayur-MiniMal-favoritesBanner,
+.ayur-MiniMal-collectionsVisual,
+.ayur-MiniMal-collectionsCard,
+.ayur-MiniMal-beforeImage,
+.ayur-MiniMal-afterImage,
+.ayur-MiniMal-timerBanner {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ayur-MiniMal-favoritesBanner {
+  background-position: 80%;
+}
+
+.ayur-MiniMal-mobileSlide {
+  min-height: 540px;
+}
+
+.ayur-MiniMal-arrow,
+.ayur-MiniMal-mobileArrow,
+.ayur-MiniMal-dot {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.ayur-MiniMal-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.ayur-MiniMal-dot.is-active {
+  border-color: #ffffff;
+  background: transparent;
+}
+
+.ayur-MiniMal-categoryCard {
+  min-height: 320px;
+  transition: flex-grow 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ayur-MiniMal-cardIdle {
+  flex: 1 1 0%;
+}
+
+.ayur-MiniMal-cardActive {
+  flex: 1.9 1 0%;
+}
+
+.ayur-MiniMal-quickViewDesktop {
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 260ms ease, transform 260ms ease;
+}
+
+.ayur-MiniMal-collectionsVisual,
+.ayur-MiniMal-collectionsCard {
+  transition: background-image 240ms ease-in-out;
+}
+
+.ayur-MiniMal-itemArrow,
+.ayur-MiniMal-itemDot {
+  transition: opacity 220ms ease, background-color 220ms ease;
+}
+
+.ayur-MiniMal-itemImage {
+  transition: transform 240ms ease;
+}
+
+.ayur-MiniMal-itemVisualWrap:hover .ayur-MiniMal-itemImage {
+  transform: scale(1.02);
+}
+
+.ayur-MiniMal-storyWrap {
+  background-color: #1f1f1f;
+}
+
+.ayur-MiniMal-storyControlButton {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  background: rgba(20, 20, 20, 0.22);
+}
+
+.ayur-MiniMal-storyArticleImage {
+  transition: transform 260ms ease;
+}
+
+.ayur-MiniMal-contactPromoWrap {
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.ayur-MiniMal-contactPromoImage {
+  transition: transform 320ms ease;
+}
+
+.ayur-MiniMal-contactPromoWrap:hover .ayur-MiniMal-contactPromoImage {
+  transform: scale(1.02);
+}
+
+.ayur-MiniMal-socialCard {
+  background: #efeded;
+}
+
+.ayur-MiniMal-socialImage {
+  transition: transform 260ms ease;
+}
+
+.ayur-MiniMal-socialCard:hover .ayur-MiniMal-socialImage {
+  transform: scale(1.03);
+}
+
+.ayur-MiniMal-collectionPromoImage {
+  transition: transform 260ms ease;
+}
+
+.ayur-MiniMal-collectionPromoCard:hover .ayur-MiniMal-collectionPromoImage {
+  transform: scale(1.02);
+}
+
+.ayur-MiniMal-storiesFeaturedCard:hover .ayur-MiniMal-storyArticleImage {
+  transform: scale(1.02);
+}
+
+.ayur-MiniMal-faqAnswerWrap {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 280ms ease, opacity 220ms ease;
+}
+
+.ayur-MiniMal-faqAnswerWrap.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.ayur-MiniMal-compareHandle {
+  height: 68px;
+  width: 24px;
+}
+
+.ayur-MiniMal-compareChevron {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.ayur-MiniMal-compareChevronLeft {
+  right: calc(100% + 12px);
+}
+
+.ayur-MiniMal-compareChevronRight {
+  left: calc(100% + 12px);
+}
+
+.ayur-MiniMal-timerBanner {
+  min-height: 420px;
+  max-height: 420px;
+}
+
+.ayur-MiniMal-timerOverlay {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 767px) {
+  .ayur-MiniMal-contactPromoImage {
+    object-position: 80%;
+  }
+}
+
+@media (min-width: 768px) {
+  .ayur-MiniMal-hero {
+    max-height: 640px;
+  }
+
+  .ayur-MiniMal-slide {
+    min-height: 640px;
+  }
+
+  .ayur-MiniMal-categoryCard {
+    min-height: 560px;
+  }
+
+  .ayur-MiniMal-productCard:hover .ayur-MiniMal-quickViewDesktop {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .ayur-MiniMal-favoritesBanner {
+    background-position: center;
+  }
+
+  .ayur-MiniMal-contactPromoWrap {
+    position: relative;
+  }
+
+  .ayur-MiniMal-contactPromoWrap .ayur-MiniMal-contactPromoImage {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .ayur-MiniMal-contactPromoContent {
+    position: relative;
+    z-index: 1;
+  }
+
+  .ayur-MiniMal-compareHandle {
+    height: 140px;
+    width: 28px;
+  }
+
+  .ayur-MiniMal-timerBanner {
+    min-height: 620px;
+    max-height: 620px;
+  }
+}

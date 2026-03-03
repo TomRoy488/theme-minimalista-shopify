@@ -1,0 +1,67 @@
+.ayur-MiniMal-productMedia {
+  position: relative;
+}
+
+.ayur-MiniMal-productMedia > img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.ayur-MiniMal-productGalleryTile {
+  min-height: 220px;
+}
+
+.ayur-MiniMal-productStoryBanner {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ayur-MiniMal-productModalOverlay {
+  animation: ayur-MiniMal-modalFade 220ms ease;
+}
+
+.ayur-MiniMal-productModalImage {
+  transform-origin: center center;
+  transition: transform 220ms ease;
+}
+
+.ayur-MiniMal-productAccordionAnswerWrap {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 280ms ease, opacity 220ms ease;
+}
+
+.ayur-MiniMal-productAccordionAnswerWrap.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.ayur-MiniMal-relatedRail {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.ayur-MiniMal-relatedRail::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes ayur-MiniMal-modalFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (min-width: 768px) {
+  .ayur-MiniMal-productGalleryTile {
+    min-height: 320px;
+  }
+}

@@ -1,0 +1,17 @@
+.ayur-MiniMal-cartPromoCard {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.ayur-MiniMal-cartPromoCard::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+@media (min-width: 768px) {
+  .ayur-MiniMal-cartPromoCard {
+    min-height: 580px;
+  }
+}
